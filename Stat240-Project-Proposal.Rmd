@@ -13,10 +13,13 @@ Communication
 
   - Group will communicate through Messages and meeting through out the week will be determined on a day-to-day basis
   - Group will share documents on Github at github.com/JustinL12/Stat240-Project
+  - Justin will graph the data
+  - YingZhao will focus on overview of data
+  - Josie will work on presentation and conclusion details
  
 Question
 
-  - How does the change in weight of a dog differ basied on breed.
+  - How does the change in weight of a dog differ based on breed.
   - http://kaggle.com/datasets/waqi786/dogs-dataset-3000-records?resource=download
  
 ```{r}
@@ -26,8 +29,8 @@ dogs_dataset <- read_csv("~/STAT 240/Data/dogs_dataset.csv")
 
 Description of Data
 
-  - Waqar Ali
-  - Breed, Age, Weight
+  - Author: Waqar Ali
+  - Key Points: Breed, Age, Weight
   - Each row represents one singular Dog
  
 Graph Outline
@@ -36,6 +39,6 @@ Graph Outline
 
 Inference
 
-  - Inference on population mean
+  - Is there a significant difference in the average weight change between Breed A and Breed B
  
 
